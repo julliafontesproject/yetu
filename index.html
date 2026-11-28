@@ -1,21 +1,31 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Black Drop YETU</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
 <style>
 /* Layout: estética NØEMA (fundo void, faixas bone-paper, tipografia apertada, contornos finos, um sinal violeta).
    Hero com o "prato" do DJ girando; faixa de urgência; ofertas em papel; estrutura com fotos; bônus; contagem final. Um só visual escuro, de propósito. */
 :root {
-  --ink: #f1f0ea;
-  --paper: #e7e5de;
-  --void: #050506;
-  --void-soft: #0b0b0d;
-  --line: rgba(241, 240, 234, 0.18);
-  --line-dark: rgba(5, 5, 6, 0.18);
-  --electric: #6c63ff;
-  --signal: #a9a5ff;
-  --muted: rgba(241, 240, 234, 0.62);
-  --muted-dark: rgba(5, 5, 6, 0.6);
-  --live: #7bff82;
+  --ink: #F7F5EF;
+  --paper: #F7F5EF;
+  --sand: #D2AE90;
+  --purple: #381A56;
+  --purple-glow: #6a3a9a;
+  --lime: #D9F301;
+  --void: #1A1322;
+  --void-soft: #241a30;
+  --line: rgba(247, 245, 239, 0.16);
+  --line-dark: rgba(26, 19, 34, 0.18);
+  --electric: #381A56;
+  --signal: #D9F301;
+  --muted: rgba(247, 245, 239, 0.66);
+  --muted-dark: rgba(26, 19, 34, 0.66);
+  --live: #D9F301;
   --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --text: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --mono: "Courier New", ui-monospace, monospace;
@@ -27,7 +37,7 @@ html { background: var(--void); scroll-behavior: smooth; }
 body { margin: 0; background: var(--void); color: var(--ink); font-family: var(--text); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; max-width: 100%; }
-::selection { background: var(--electric); color: #fff; }
+::selection { background: var(--lime); color: var(--void); }
 :focus-visible { outline: 1px solid var(--signal); outline-offset: 4px; }
 .gut { padding-left: max(16px, var(--pad), env(safe-area-inset-left, 0px)); padding-right: max(16px, var(--pad), env(safe-area-inset-right, 0px)); }
 .label { font-size: 0.64rem; letter-spacing: 0.18em; text-transform: uppercase; }
@@ -38,14 +48,14 @@ img { display: block; width: 100%; max-width: 100%; }
 /* nav */
 .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 120; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem;
   padding-top: calc(1.1rem + env(safe-area-inset-top, 0px)); padding-bottom: 1.1rem; mix-blend-mode: difference; color: var(--ink); }
-.brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; letter-spacing: 0.24em; font-size: 0.86rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; font-family: "Archivo Black", "Arial Black", Arial, sans-serif; font-weight: 400; letter-spacing: -0.02em; font-size: 1.15rem; line-height: 1; }
 .brand svg { width: 28px; height: 28px; }
 .status { display: flex; align-items: center; gap: 0.55rem; }
-.status::before { content: ""; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--live); box-shadow: 0 0 12px rgba(123,255,130,.7); }
+.status::before { content: ""; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--live); box-shadow: 0 0 12px rgba(217,243,1,.7); }
 .nav .go { justify-self: end; border-bottom: 1px solid currentColor; padding-bottom: 0.25rem; }
 
 /* hero */
-.hero { position: relative; overflow: hidden; background: #000; isolation: isolate; padding-top: calc(6.5rem + env(safe-area-inset-top, 0px)); padding-bottom: 3rem; }
+.hero { position: relative; overflow: hidden; background: radial-gradient(ellipse 70% 70% at 80% 40%, #2c1646, #120d18 70%); isolation: isolate; padding-top: calc(6.5rem + env(safe-area-inset-top, 0px)); padding-bottom: 3rem; }
 .hero__grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
 .hero__copy { min-width: 0; position: relative; z-index: 2; }
 .eyebrow { display: flex; align-items: center; gap: 1rem; }
@@ -63,7 +73,7 @@ img { display: block; width: 100%; max-width: 100%; }
 .hero__foot { margin-top: 2.2rem; display: flex; align-items: center; gap: 1.4rem 2rem; flex-wrap: wrap; }
 .btn { display: inline-flex; align-items: center; gap: 0.9rem; padding: 1.15rem 1.6rem; background: var(--ink); color: var(--void); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; transition: background .35s, color .35s; }
 .btn::after { content: "→"; font-size: 1rem; letter-spacing: 0; transition: transform .35s cubic-bezier(.16,1,.3,1); }
-.btn:hover { background: var(--electric); color: #fff; }
+.btn:hover { background: var(--lime); color: var(--void); }
 .btn:hover::after { transform: translateX(5px); }
 .btn--dark { background: var(--void); color: var(--ink); }
 .small { font-size: 0.74rem; color: var(--muted); line-height: 1.5; }
@@ -73,11 +83,11 @@ img { display: block; width: 100%; max-width: 100%; }
 .deck__rings { position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--line); }
 .deck__rings::before, .deck__rings::after { content: ""; position: absolute; border-radius: 50%; border: 1px solid var(--line); }
 .deck__rings::before { inset: 9%; }
-.deck__rings::after { inset: -9%; border-color: rgba(241,240,234,.08); }
+.deck__rings::after { inset: -9%; border-color: rgba(247,245,239,.08); }
 .platter { position: absolute; inset: 15%; border-radius: 50%; background:
-  repeating-radial-gradient(circle at 50% 50%, #0c0c10 0 2px, #050506 2px 4px); box-shadow: 0 0 0 1px rgba(169,165,255,.45), 0 0 90px rgba(108,99,255,.28), inset 0 0 60px rgba(0,0,0,.9);
+  repeating-radial-gradient(circle at 50% 50%, #1d1526 0 2px, #120d18 2px 4px); box-shadow: 0 0 0 1px rgba(217,243,1,.45), 0 0 90px rgba(106,58,154,.55), inset 0 0 60px rgba(0,0,0,.9);
   animation: spin 1.875s linear infinite; }
-.platter::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 20deg, transparent 0 8%, rgba(169,165,255,.22) 10%, transparent 14% 58%, rgba(255,255,255,.08) 60%, transparent 64%); }
+.platter::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 20deg, transparent 0 8%, rgba(217,243,1,.16) 10%, transparent 14% 58%, rgba(255,255,255,.08) 60%, transparent 64%); }
 .platter__label { position: absolute; inset: 31%; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 1px rgba(241,240,234,.3); }
 .platter__label img { height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.15) brightness(.9); }
 .platter__label::after { content: ""; position: absolute; inset: 0; background: var(--electric); mix-blend-mode: color; }
@@ -91,7 +101,7 @@ img { display: block; width: 100%; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) { .platter, .strip__track { animation: none !important; } html { scroll-behavior: auto; } }
 
 /* strip */
-.strip { overflow: hidden; border-block: 1px solid var(--line); background: var(--electric); color: #fff; }
+.strip { overflow: hidden; border-block: 1px solid var(--line); background: var(--lime); color: var(--void); }
 .strip__track { display: flex; width: max-content; animation: marquee 26s linear infinite; }
 .strip__track span { padding: 0.95rem 1.4rem; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap; }
 .strip__track span:nth-child(even) { opacity: .55; }
@@ -132,7 +142,7 @@ img { display: block; width: 100%; max-width: 100%; }
 .offers { margin-top: clamp(2.4rem, 5vw, 3.6rem); display: grid; grid-template-columns: 1.25fr 1fr 1fr; border: 1px solid var(--line); }
 .offer { position: relative; display: flex; flex-direction: column; gap: 1.6rem; padding: clamp(1.4rem, 2.6vw, 2.4rem); min-width: 0; }
 .offer + .offer { border-left: 1px solid var(--line); }
-.offer--main { background: var(--void-soft); box-shadow: inset 0 0 0 1px rgba(169,165,255,.35); }
+.offer--main { background: var(--purple); box-shadow: inset 0 0 0 2px var(--lime); }
 .offer__tag { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); }
 .offer__tag span:last-child { color: var(--signal); }
 .offer h3 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 500; letter-spacing: -0.06em; line-height: 0.95; text-wrap: balance; }
@@ -186,7 +196,7 @@ footer .brand { color: var(--ink); }
 
 /* sticky mobile cta */
 .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 130; display: none; align-items: center; justify-content: space-between; gap: 1rem;
-  padding-top: 0.8rem; padding-bottom: calc(0.8rem + env(safe-area-inset-bottom, 0px)); background: rgba(5,5,6,.9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
+  padding-top: 0.8rem; padding-bottom: calc(0.8rem + env(safe-area-inset-bottom, 0px)); background: rgba(26,19,34,.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
 .dock div { display: grid; gap: 0.2rem; }
 .dock strong { font-size: 1.15rem; letter-spacing: -0.04em; }
 .dock .btn { padding: 0.95rem 1.1rem; }
@@ -219,7 +229,26 @@ footer .brand { color: var(--ink); }
   .dock { display: flex; }
   .final::before { width: 120vw; right: -60vw; }
 }
+
+.hl { display: inline-block; justify-self: start; background: var(--lime); color: var(--void) !important; font-weight: 800; letter-spacing: 0.01em; padding: 0.45rem 0.7rem 0.4rem; font-size: clamp(1.05rem, 1.8vw, 1.35rem) !important; line-height: 1.1; }
+.hl2 { color: var(--lime); font-weight: 700; letter-spacing: 0.08em; }
+.price__side .mono { color: var(--muted); }
+.sandsec { background: var(--sand); }
+.sandsec .bonus { background: var(--line-dark); border-color: var(--line-dark); }
+.sandsec .bonus article { background: var(--paper); }
+.bonus h3, .metric--lead h2 { color: var(--purple); }
+.metric b { color: var(--purple); }
+.paper .top span:last-child, .bonus .k, .metric--lead h2 em { color: var(--purple); }
+.metric--lead h2 em { background: var(--lime); color: var(--void); padding: 0 0.15em; }
+.offer--main .offer__tag span:last-child { color: var(--lime); }
+.offer--main .btn { background: var(--lime); }
+.platter__label::after { background: var(--purple-glow); }
+.count div { background: var(--void-soft); }
+.final::before { box-shadow: 0 0 0 9vw rgba(56,26,86,.25), 0 0 120px rgba(106,58,154,.35); }
 </style>
+</head>
+<body>
+
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="yetu" viewBox="0 2 44 44"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M11 9 L21.5 19 L32 9"/><path d="M21.5 19 V40"/><path d="M6 27 V40 H38 V27"/><path d="M14 28 H30 M21.5 34 H30"/></g></symbol>
@@ -238,15 +267,15 @@ footer .brand { color: var(--ink); }
       <p class="eyebrow label">Black Drop · só até 01/12</p>
       <h1><span>CURSO</span><span class="outline">de DJ</span></h1>
       <div class="price">
-        <div class="price__main"><small>12x</small><b>R$&nbsp;197</b></div>
+        <div class="price__main"><small>12x</small><b>R$&nbsp;167</b></div>
         <div class="price__side">
           <span class="mono">de <s>R$ 3.500</s></span>
-          <strong>Menos de R$ 7 por dia.</strong>
+          <strong class="hl">MENOS DE R$ 7 POR DIA</strong>
         </div>
       </div>
       <div class="hero__foot">
-        <a class="btn js-cta" href="#">Quero minha vaga</a>
-        <span class="small">Turmas de só 3 alunos · Natal-RN<br>Total parcelado R$ 2.364</span>
+        <a class="btn js-cta" href="#" data-msg="curso">Quero minha vaga</a>
+        <span class="small"><b class="hl2">SÓ 3 ALUNOS POR TURMA</b><br>Natal-RN · total parcelado R$ 2.004</span>
       </div>
     </div>
     <div class="deck" aria-hidden="true">
@@ -261,8 +290,8 @@ footer .brand { color: var(--ink); }
 
 <div class="strip" aria-hidden="true">
   <div class="strip__track">
-    <span>Black Drop</span><span>Curso de DJ</span><span>12x R$ 197</span><span>Só 3 alunos por turma</span><span>Até 01/12</span><span>Ingresso Réveillon Maré</span>
-    <span>Black Drop</span><span>Curso de DJ</span><span>12x R$ 197</span><span>Só 3 alunos por turma</span><span>Até 01/12</span><span>Ingresso Réveillon Maré</span>
+    <span>Black Drop</span><span>Curso de DJ</span><span>12x R$ 167</span><span>Menos de R$ 7 por dia</span><span>Só 3 alunos por turma</span><span>Até 01/12</span><span>Ingresso Réveillon Maré</span>
+    <span>Black Drop</span><span>Curso de DJ</span><span>12x R$ 167</span><span>Menos de R$ 7 por dia</span><span>Só 3 alunos por turma</span><span>Até 01/12</span><span>Ingresso Réveillon Maré</span>
   </div>
 </div>
 
@@ -287,8 +316,8 @@ footer .brand { color: var(--ink); }
       <h3>Curso de DJ <span class="outline">presencial</span></h3>
       <div class="offer__price">
         <span class="from mono">de <s>R$ 3.500</s> por</span>
-        <div class="row"><small>12x</small><b>R$ 197</b></div>
-        <span class="per">Menos de R$ 7 por dia</span>
+        <div class="row"><small>12x</small><b>R$ 167</b></div>
+        <span class="per hl">MENOS DE R$ 7 POR DIA</span>
       </div>
       <ul>
         <li>16h de aulas presenciais em 8 semanas</li>
@@ -298,8 +327,8 @@ footer .brand { color: var(--ink); }
         <li>Certificado</li>
         <li><span><strong>Bônus:</strong> mentoria coletiva com TMF para os 9 primeiros, conforme disponibilidade</span></li>
       </ul>
-      <a class="btn js-cta" href="#" data-offer="Curso de DJ presencial">Garantir minha vaga</a>
-      <span class="total small">Total parcelado: R$ 2.364</span>
+      <a class="btn js-cta" href="#" data-msg="curso">Garantir minha vaga</a>
+      <span class="total small">Total parcelado: R$ 2.004</span>
     </article>
     <article class="offer">
       <div class="offer__tag label"><span>Individual</span><span>3 dias</span></div>
@@ -316,23 +345,22 @@ footer .brand { color: var(--ink); }
         <li>Discotecagem, mixagem e construção de sets</li>
         <li>Certificado</li>
       </ul>
-      <a class="btn js-cta" href="#" data-offer="Intensivo VIP de DJ">Quero o intensivo</a>
+      <a class="btn js-cta" href="#" data-msg="intensivo">Quero o intensivo</a>
       <span class="total small">Total parcelado: R$ 1.764</span>
     </article>
     <article class="offer">
       <div class="offer__tag label"><span>Online</span><span>Upgrade</span></div>
-      <h3>Mentoria <span class="outline">DJM-V10 + DJM-A9</span></h3>
+      <h3>Mentoria <span class="outline">online</span></h3>
       <div class="offer__price">
-        <span class="from mono">Adicione à formação</span>
+        <span class="from mono">DJM-V10 + DJM-A9 · adicione à formação</span>
         <div class="row"><small>+12x</small><b>R$ 97</b></div>
-        <span class="per">Os mixers dos clubes, na prática</span>
+        <span class="per">Upgrade da sua formação</span>
       </div>
       <ul>
-        <li>Mentoria online</li>
-        <li>Upgrade da sua formação na YETU</li>
-        <li>Domine os mixers DJM-V10 e DJM-A9</li>
+        <li><span><strong>DJM-V10:</strong> domine as funcionalidades do mixer usado por Vintage Culture, Mochakk e outros grandes DJs.</span></li>
+        <li><span><strong>DJM-A9:</strong> domine as funcionalidades do mixer usado por David Guetta, Alok e outros grandes nomes.</span></li>
       </ul>
-      <a class="btn js-cta" href="#" data-offer="Mentoria DJM-V10 + DJM-A9">Quero o upgrade</a>
+      <a class="btn js-cta" href="#" data-msg="mentoria">Quero o upgrade</a>
       <span class="total small">Total parcelado: R$ 1.164</span>
     </article>
   </div>
@@ -343,7 +371,7 @@ footer .brand { color: var(--ink); }
   <div class="included mono" style="margin-top:1.6rem"><span>Equipamento profissional</span><span>Aulas presenciais</span><span>Turmas de 3</span><span>Treino livre</span><span>Certificado</span></div>
 </section>
 
-<section class="paper sec gut" aria-labelledby="bo-t">
+<section class="paper sec gut sandsec" aria-labelledby="bo-t">
   <div class="top label"><span id="bo-t">Bônus da Black</span><span>Conforme disponibilidade</span></div>
   <div class="bonus">
     <article>
@@ -370,7 +398,7 @@ footer .brand { color: var(--ink); }
   <h2 id="fi-t">Sua vaga <span class="outline">no drop.</span></h2>
   <div class="hero__foot">
     <a class="btn js-cta" href="#">Garantir minha vaga</a>
-    <span class="small">Curso de DJ a partir de 12x R$ 197<br>Atendimento pelo WhatsApp</span>
+    <span class="small">Curso de DJ a partir de 12x R$ 167<br>Atendimento pelo WhatsApp</span>
   </div>
 </section>
 
@@ -380,14 +408,21 @@ footer .brand { color: var(--ink); }
 </footer>
 
 <div class="dock gut">
-  <div><span class="mono" style="color:var(--muted)">Curso de DJ · até 01/12</span><strong>12x R$ 197</strong></div>
+  <div><span class="mono" style="color:var(--muted)">Curso de DJ · até 01/12</span><strong>12x R$ 167</strong><span class="mono" style="color:var(--lime)">menos de R$ 7/dia</span></div>
   <a class="btn js-cta" href="#">Matricular</a>
 </div>
 
 <script>
-var WA_LINK = "https://wa.me/5584996980903?text=" + encodeURIComponent("Quero minha vaga na black da YETU 😉");
+/* Frase do WhatsApp de cada botão */
+var WA_NUM = "5584996980903";
+var WA_MSG = {
+  geral: "Quero minha vaga na black da YETU 😉",
+  curso: "Quero minha vaga no Curso de DJ presencial da black da YETU 😉",
+  intensivo: "Quero minha vaga no Intensivo VIP de DJ da black da YETU 😉",
+  mentoria: "Quero o upgrade da Mentoria online DJM-V10 + DJM-A9 da black da YETU 😉"
+};
 document.querySelectorAll(".js-cta").forEach(function (a) {
-  a.href = WA_LINK;
+  a.href = "https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent(WA_MSG[a.getAttribute("data-msg")] || WA_MSG.geral);
   a.target = "_blank";
   a.rel = "noopener";
 });
@@ -409,4 +444,5 @@ document.querySelectorAll(".js-cta").forEach(function (a) {
 })();
 </script>
 
-</body></html>
+</body>
+</html>
