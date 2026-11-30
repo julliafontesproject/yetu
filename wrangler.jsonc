@@ -2,7 +2,7 @@
 //   yetumusic.com.br        -> index.html da raiz (página da Black)
 //   links.yetumusic.com.br  -> pasta links/ (página de links da bio)
 {
-  "name": "yetu-black-friday",
+  "name": "yetu",
   "main": "worker.js",
   "compatibility_date": "2025-11-01",
   "assets": {
