@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YETU Music · Links</title>
+<meta name="description" content="YETU Music: escola de DJs, produção e eventos em Parnamirim-RN. WhatsApp, eventos e localização.">
+<meta property="og:title" content="YETU Music · Links">
+<meta property="og:description" content="Escola de DJs, produção e eventos em Parnamirim-RN.">
+<meta property="og:image" content="dupla.jpg">
+<meta name="theme-color" content="#0d0912">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Assistant:wght@200;300;400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: abertura em tela cheia com anel de partículas (um "prato" de luz em roxo e lime), pílula de vidro, título fino
+   com a última palavra apagada, botões de vidro. Abaixo, abas e cartões de vidro fosco. Visual escuro único, da marca. */
+:root {
+  --purple: #381A56;
+  --purple-glow: #8b4fd6;
+  --sand: #D2AE90;
+  --lime: #D9F301;
+  --paper: #F7F5EF;
+  --void: #0d0912;
+  --glass: rgba(26,19,34,.55);
+  --glass-hi: rgba(247,245,239,.06);
+  --line: rgba(247,245,239,.12);
+  --muted: rgba(247,245,239,.6);
+  --display: "League Spartan", "Helvetica Neue", Arial, sans-serif;
+  --text: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --title: "Assistant", "Helvetica Neue", Arial, sans-serif; /* neutro, como a referência */
+  /* --display (fonte da identidade YETU) só nos links: botões, abas e cartões de link */
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { background: var(--void); }
+body { margin: 0; color: var(--paper); font-family: var(--text); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.wrap { position: relative; z-index: 2; max-width: 520px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* abertura */
+.hero { position: relative; overflow: hidden; min-height: 640px; display: grid; place-items: center; text-align: center;
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 3rem); padding-bottom: 3rem; }
+#ring { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%; z-index: 1; background: linear-gradient(180deg, transparent, var(--void)); pointer-events: none; }
+.hero__in { display: grid; justify-items: center; gap: 1.25rem; max-width: 520px; }
+
+.pill { position: relative; display: inline-flex; align-items: center; gap: .55rem; height: 40px; padding: 0 1.1rem; border-radius: 999px;
+  background: rgba(13,9,18,.55); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); font-size: .82rem; font-weight: 500; white-space: nowrap; }
+.pill svg { width: 16px; height: 16px; color: var(--lime); }
+.ringline { position: absolute; inset: 0; padding: 1px; border-radius: inherit; pointer-events: none;
+  background-image: linear-gradient(90deg, rgba(247,245,239,.1), rgba(217,243,1,.7), rgba(139,79,214,.7), rgba(247,245,239,.1));
+  background-size: 200% 100%; -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor;
+  mask-composite: exclude; animation: slide 4s linear infinite; }
+@keyframes slide { from { background-position: 0% 0; } to { background-position: 200% 0; } }
+
+h1 { margin: 0; font-family: var(--title); font-weight: 300; font-size: clamp(3rem, 14vw, 4.6rem); line-height: .95; letter-spacing: -.02em; text-wrap: balance; }
+h1 .fade { background: linear-gradient(90deg, var(--paper), rgba(247,245,239,.35)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sub { margin: 0; max-width: 30ch; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+.sub b { color: var(--sand); font-weight: 500; }
+
+.btns { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: .4rem; }
+.gbtn { font-family: var(--display); font-weight: 700 !important; text-transform: uppercase; letter-spacing: .01em; position: relative; display: inline-flex; align-items: center; gap: .8rem; height: 54px; padding: 0 .55rem 0 1.4rem; border-radius: 999px;
+  background: linear-gradient(180deg, rgba(56,26,86,.75), rgba(13,9,18,.75)); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 rgba(247,245,239,.25), 0 10px 30px rgba(0,0,0,.35); font-weight: 500; font-size: 1rem; transition: transform .3s; }
+.gbtn::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(160deg, rgba(247,245,239,.55), rgba(247,245,239,.05) 50%, rgba(217,243,1,.45));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.gbtn .ico { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--lime); color: var(--void); font-size: 1rem; transition: transform .3s; }
+.gbtn:hover { transform: translateY(-2px); }
+.gbtn:hover .ico { transform: rotate(-45deg); }
+.gbtn--ghost { padding: 0 1.4rem; background: rgba(247,245,239,.06); box-shadow: none; color: rgba(247,245,239,.85); }
+.gbtn--ghost::before { background: var(--line); }
+.cue { margin-top: .6rem; color: var(--muted); font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; display: grid; justify-items: center; gap: .4rem; }
+.cue i { width: 1px; height: 26px; background: linear-gradient(var(--lime), transparent); animation: cue 2s ease-in-out infinite; }
+@keyframes cue { 0%,100% { transform: scaleY(.4); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } }
+
+/* conteúdo */
+main.wrap { margin-top: -1rem; padding-bottom: 2rem; }
+.tag { font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 500; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: 58%; gap: .6rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .4rem; scrollbar-width: none; }
+.strip::-webkit-scrollbar { display: none; }
+.strip figure { margin: 0; scroll-snap-align: start; position: relative; aspect-ratio: 4/5; overflow: hidden; border-radius: 22px; background: var(--purple); }
+.strip img { width: 100%; height: 100%; object-fit: cover; }
+.strip figcaption { position: absolute; left: .6rem; bottom: .6rem; padding: .35rem .7rem; border-radius: 999px; background: rgba(13,9,18,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+
+.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; margin-top: 1.3rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 5px; border-radius: 999px;
+  background: rgba(13,9,18,.7); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid var(--line); }
+.tabs a { font-family: var(--display); display: flex; justify-content: center; align-items: center; gap: .35rem; padding: .75rem .3rem; border-radius: 999px; font-weight: 700; font-size: .82rem; text-transform: uppercase; letter-spacing: .02em; color: var(--muted); transition: background .25s, color .25s; }
+.tabs a[aria-current="page"] { background: var(--paper); color: var(--void); }
+.tabs .count { display: inline-grid; place-items: center; min-width: 1.3rem; height: 1.3rem; border-radius: 999px; background: var(--lime); color: var(--void); font-size: .66rem; font-weight: 700; }
+
+.panel { padding-block: 1.3rem 1rem; display: grid; gap: .65rem; }
+.link { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; padding: 1.05rem .7rem 1.05rem 1.25rem; border-radius: 22px;
+  background: linear-gradient(180deg, var(--glass-hi), rgba(247,245,239,.02)); border: 1px solid var(--line); transition: border-color .25s, transform .25s; }
+.link:hover { border-color: rgba(217,243,1,.45); transform: translateY(-1px); }
+.link b { display: block; font-family: var(--display); font-weight: 700; font-size: 1.15rem; line-height: 1.05; text-transform: uppercase; letter-spacing: .01em; }
+.link small { display: block; margin-top: .3rem; color: var(--muted); font-size: .8rem; }
+.link .arr { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); font-size: .95rem; transition: transform .3s, background .3s, color .3s; }
+.link:hover .arr { background: var(--lime); color: var(--void); transform: rotate(-45deg); border-color: var(--lime); }
+.link--hot { background: radial-gradient(120% 140% at 0% 0%, rgba(217,243,1,.22), transparent 55%), linear-gradient(180deg, rgba(56,26,86,.8), rgba(26,19,34,.8)); border-color: rgba(217,243,1,.35); }
+.link--hot .arr { background: var(--lime); color: var(--void); border-color: var(--lime); }
+.link--hot .tag { display: inline-block; margin-bottom: .4rem; color: var(--lime); }
+.sec { margin: .9rem 0 0; color: var(--sand); }
+
+/* local */
+.map { position: relative; aspect-ratio: 16/10; max-width: 100%; border-radius: 22px; overflow: hidden; border: 1px solid var(--line);
+  background: radial-gradient(circle at 50% 50%, rgba(217,243,1,.25) 0 10%, transparent 40%),
+    repeating-radial-gradient(circle at 50% 50%, transparent 0 22px, rgba(247,245,239,.07) 22px 23px), linear-gradient(160deg, #2a1640, #120c19); }
+.pin { position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; background: var(--lime); color: var(--void); display: grid; place-items: center; box-shadow: 0 0 0 10px rgba(217,243,1,.18), 0 0 40px rgba(217,243,1,.5); }
+.pin svg { width: 28px; height: 28px; }
+.addr { display: grid; gap: .3rem; padding: .4rem .3rem; }
+.addr b { font-family: var(--title); font-weight: 400; font-size: 1.4rem; line-height: 1.1; }
+.addr small { color: var(--muted); font-size: .85rem; }
+
+/* eventos */
+.ev { display: grid; grid-template-columns: 74px 1fr; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(180deg, var(--glass-hi), rgba(247,245,239,.02)); }
+.ev__img { grid-column: 1 / -1; aspect-ratio: 16/9; width: 100%; object-fit: cover; }
+.ev__date { display: grid; align-content: center; justify-items: center; gap: .1rem; padding: .8rem .3rem; background: linear-gradient(180deg, rgba(139,79,214,.45), rgba(56,26,86,.6)); }
+.ev__date b { font-family: var(--title); font-weight: 300; font-size: 2.1rem; line-height: .9; font-variant-numeric: tabular-nums; }
+.ev__date span { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sand); }
+.ev__body { padding: .95rem 1rem; display: grid; gap: .35rem; min-width: 0; }
+.ev__body h3 { margin: 0; font-family: var(--title); font-weight: 400; font-size: 1.25rem; line-height: 1.05; }
+.ev__meta { color: var(--muted); font-size: .82rem; }
+.ev__cta { font-family: var(--display); justify-self: start; margin-top: .35rem; padding: .55rem 1rem; border-radius: 999px; background: var(--lime); color: var(--void); font-weight: 700; font-size: .78rem; text-transform: uppercase; }
+.ev--past { opacity: .6; }
+.empty { padding: 1.4rem 1.15rem; border-radius: 22px; border: 1px dashed var(--line); color: var(--muted); font-size: .9rem; text-align: center; }
+
+.foot { padding-block: 1rem 2.5rem; display: grid; justify-items: center; gap: .5rem; color: var(--muted); text-align: center; }
+.lockup { display: flex; align-items: center; gap: .7rem; color: var(--paper); }
+.lockup .disc { width: 44px; height: 44px; border-radius: 50%; background: var(--paper); color: var(--void); display: grid; place-items: center; }
+.lockup .disc svg { width: 26px; height: 26px; }
+.lockup b { font-family: var(--display); font-weight: 700; font-size: 1.6rem; letter-spacing: .01em; line-height: 1; padding-top: .2rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.info { list-style: none; margin: 0 0 .9rem; padding: 0; display: grid; gap: .55rem; }
+.info li { display: grid; gap: .2rem; padding: .9rem 1rem; border-radius: 16px; background: var(--glass); border: 1px solid var(--line); }
+.info b { font-weight: 600; font-size: .98rem; }
+.info span { color: var(--muted); font-size: .88rem; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="yetu" viewBox="0 2 44 44"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M11 9 L21.5 19 L32 9"/><path d="M21.5 19 V40"/><path d="M6 27 V40 H38 V27"/><path d="M14 28 H30 M21.5 34 H30"/></g></symbol>
+</svg>
+
+<header class="hero">
+  <canvas id="ring" aria-hidden="true"></canvas>
+  <div class="wrap hero__in">
+    <span class="pill"><span class="ringline"></span><svg aria-hidden="true"><use href="#yetu"/></svg>Escola de DJs · Parnamirim</span>
+    <h1>YETU <span class="fade">Music</span></h1>
+    <p class="sub">Young enough to unify. Curso de DJ, produção e eventos com <b>equipamento de palco</b>.</p>
+    <div class="btns">
+      <a class="gbtn" data-wa="geral" href="#" target="_blank" rel="noopener">Falar no WhatsApp <span class="ico">↗</span></a>
+      <a class="gbtn gbtn--ghost" href="#eventos">Ver eventos</a>
+    </div>
+    <span class="cue" aria-hidden="true">Role<i></i></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="strip" aria-label="Fotos da YETU">
+    <figure><img src="dupla.jpg" alt="Dois DJs sorrindo atrás da controladora"><figcaption class="tag">Na cabine</figcaption></figure>
+    <figure><img src="aula.jpg" alt="Aula prática, aluna mixando na Pioneer com o professor" loading="lazy"><figcaption class="tag">Aula</figcaption></figure>
+    <figure><img src="estudio.jpg" alt="DJ mixando no estúdio com luz vermelha" loading="lazy"><figcaption class="tag">Estúdio</figcaption></figure>
+    <figure><img src="alunos.jpg" alt="Alunos da YETU" loading="lazy"><figcaption class="tag">Alunos</figcaption></figure>
+    <figure><img src="eventos.jpg" alt="Evento da YETU" loading="lazy"><figcaption class="tag">Eventos</figcaption></figure>
+  </div>
+
+  <nav class="tabs" aria-label="Seções">
+    <a href="#whatsapp" data-tab="whatsapp">WhatsApp</a>
+    <a href="#eventos" data-tab="eventos">Eventos<span class="count" id="evCount" hidden></span></a>
+    <a href="#local" data-tab="local">Local</a>
+    <a href="#sobre" data-tab="sobre">Sobre</a>
+  </nav>
+
+  <section class="panel" id="p-whatsapp">
+    <a class="link link--hot" data-wa="geral" href="#" target="_blank" rel="noopener">
+      <span><span class="tag">Resposta rápida</span><b>Falar no WhatsApp</b><small>(84) 99698-0903</small></span><span class="arr">↗</span>
+    </a>
+    <p class="sec tag">Quero saber sobre</p>
+    <a class="link" data-wa="curso" href="#" target="_blank" rel="noopener"><span><b>Curso de DJ presencial</b><small>Do zero à primeira gig</small></span><span class="arr">↗</span></a>
+    <a class="link" data-wa="vip" href="#" target="_blank" rel="noopener"><span><b>Intensivo VIP</b><small>Aulas individuais, no seu ritmo</small></span><span class="arr">↗</span></a>
+    <a class="link" data-wa="mentoria" href="#" target="_blank" rel="noopener"><span><b>Mentoria DJM-V10 + A9</b><small>Os mixers dos grandes palcos</small></span><span class="arr">↗</span></a>
+    <a class="link" href="https://instagram.com/yetumusic" target="_blank" rel="noopener"><span><b>Instagram</b><small>@yetumusic</small></span><span class="arr">↗</span></a>
+  </section>
+
+  <section class="panel" id="p-eventos" hidden>
+    <p class="sec tag" style="margin-top:0">Próximos</p>
+    <div id="evNext" style="display:grid;gap:.65rem"></div>
+    <p class="sec tag" id="pastTitle">Já rolou</p>
+    <div id="evPast" style="display:grid;gap:.65rem"></div>
+  </section>
+
+  <section class="panel" id="p-local" hidden>
+    <div class="map" aria-hidden="true"><span class="pin"><svg><use href="#yetu"/></svg></span></div>
+    <div class="addr">
+      <span class="tag" style="color:var(--sand)">Estúdio YETU Music</span>
+      <b id="endereco"></b>
+      <small id="bairro"></small>
+      <small id="horario"></small>
+    </div>
+    <a class="link link--hot" id="maps" href="#" target="_blank" rel="noopener"><span><b>Abrir no Google Maps</b><small>Ver rota até a YETU</small></span><span class="arr">↗</span></a>
+    <a class="link" id="waze" href="#" target="_blank" rel="noopener"><span><b>Ir pelo Waze</b></span><span class="arr">↗</span></a>
+    <a class="link" data-wa="visita" href="#" target="_blank" rel="noopener"><span><b>Agendar uma visita</b><small>Conheça o estúdio antes de se matricular</small></span><span class="arr">↗</span></a>
+  </section>
+  <section class="panel" id="p-sobre" hidden>
+    <p class="sec tag" style="margin-top:0">A YETU Music</p>
+    <ul class="info">
+      <li><b>Escola de DJs</b><span>Aulas práticas em equipamento de palco, do zero à primeira gig</span></li>
+      <li><b>Produção musical</b><span>Estúdio próprio para criar e finalizar suas faixas</span></li>
+      <li><b>Eventos</b><span>Festas e aulas abertas para tocar e viver a cena</span></li>
+      <li><b>Turmas pequenas</b><span>Atendimento com hora marcada em Nova Parnamirim</span></li>
+    </ul>
+    <a class="link link--hot" href="https://yetumusic.com.br/"><span><span class="tag">Até 01/12</span><b>Black Drop</b><small>Condições especiais de Black Friday</small></span><span class="arr">↗</span></a>
+    <a class="link" href="https://instagram.com/yetumusic" target="_blank" rel="noopener"><span><b>Instagram</b><small>@yetumusic</small></span><span class="arr">↗</span></a>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span class="lockup"><span class="disc"><svg aria-hidden="true"><use href="#yetu"/></svg></span><b>YETU MUSIC</b></span>
+  <span class="tag">@yetumusic</span>
+</footer>
+
+<script>
+/* ======== Anel de partículas (abertura) ======== */
+(function () {
+  var cv = document.getElementById("ring"), ctx = cv.getContext("2d");
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var W, H, dpr, cx, cy, R;
+  var STRANDS = 46, PTS = 260;
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    cx = W / 2; cy = H * 0.46; R = Math.min(W * 0.62, H * 0.42, 340);
+  }
+  /* cor pelo ângulo: topo lime -> laterais roxo -> base bege claro */
+  function col(a, k) {
+    var t = (Math.sin(a - Math.PI / 2) + 1) / 2; /* 0 topo, 1 base */
+    var r, g, b;
+    if (t < 0.5) { var u = t / 0.5; r = 217 + (139 - 217) * u; g = 243 + (79 - 243) * u; b = 1 + (214 - 1) * u; }
+    else { var v = (t - 0.5) / 0.5; r = 139 + (230 - 139) * v; g = 79 + (200 - 79) * v; b = 214 + (230 - 214) * v; }
+    return "rgba(" + (r | 0) + "," + (g | 0) + "," + (b | 0) + "," + k + ")";
+  }
+  function frame(ms) {
+    var t = ms / 1000;
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = "#0d0912"; ctx.fillRect(0, 0, W, H);
+    var g = ctx.createRadialGradient(cx, cy, R * 0.2, cx, cy, R * 1.5);
+    g.addColorStop(0, "rgba(56,26,86,.55)"); g.addColorStop(0.6, "rgba(56,26,86,.18)"); g.addColorStop(1, "rgba(13,9,18,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.globalCompositeOperation = "lighter";
+    for (var s = 0; s < STRANDS; s++) {
+      var f = s / STRANDS, off = (f - 0.5) * R * 0.34;
+      for (var i = 0; i < PTS; i++) {
+        var a = (i / PTS) * Math.PI * 2 + t * 0.05;
+        var w = Math.sin(a * 3 + t * 0.9 + f * 4) * 9 + Math.sin(a * 7 - t * 1.3 + f * 9) * 5 + Math.sin(a * 13 + t * 0.6) * 2.5;
+        var rr = R + off + w * (0.6 + f);
+        var x = cx + Math.cos(a) * rr, y = cy + Math.sin(a) * rr * 0.92;
+        var edge = 1 - Math.abs(f - 0.5) * 2;
+        ctx.fillStyle = col(a, 0.18 + edge * 0.6);
+        var sz = 0.9 + edge * 1.3;
+        ctx.fillRect(x, y, sz, sz);
+      }
+    }
+    if (!still) requestAnimationFrame(frame);
+  }
+  size(); window.addEventListener("resize", size);
+  if (still) frame(0); else requestAnimationFrame(frame);
+})();
+</script>
+
+<script>
+/* ======== EVENTOS: para atualizar, edite só esta lista ========
+   data: "AAAA-MM-DD" · foto: arquivo ao lado da página ou deixe "" · link: ingresso/inscrição ou "" (vai pro WhatsApp) */
+var EVENTOS = [
+  { data: "2026-12-31", nome: "Réveillon Maré", local: "Natal · RN", hora: "", foto: "eventos.jpg", link: "", nota: "Quem se matricula na Black Drop ganha o ingresso" },
+  { data: "2026-11-22", nome: "Aula aberta YETU", local: "Estúdio YETU · Parnamirim", hora: "19h", foto: "", link: "", nota: "Exemplo: troque pelos eventos reais" }
+];
+
+/* ======== LOCALIZAÇÃO ======== */
+var ENDERECO = "Av. Maria Lacerda Montenegro, 2074";
+var BAIRRO = "Nova Parnamirim, Parnamirim - RN · CEP 59152-600";
+var HORARIO = "Atendimento com hora marcada";
+var BUSCA_MAPA = "Av. Maria Lacerda Montenegro, 2074, Nova Parnamirim, Parnamirim - RN, 59152-600";
+
+/* ======== WhatsApp ======== */
+var WA_NUM = "5584996980903";
+var WA_MSG = {
+  black: "Quero minha vaga na black da YETU 😉",
+  curso: "Oi! Quero saber mais sobre o Curso de DJ da YETU.",
+  vip: "Oi! Quero saber mais sobre o Intensivo VIP da YETU.",
+  mentoria: "Oi! Quero saber mais sobre a Mentoria DJM-V10 + A9.",
+  geral: "Oi, YETU! Vim pelo link da bio.",
+  visita: "Oi! Quero agendar uma visita ao estúdio da YETU.",
+  evento: "Oi! Quero ingresso para: "
+};
+function wa(msg) { return "https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent(msg); }
+document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = wa(WA_MSG[a.getAttribute("data-wa")] || WA_MSG.geral); });
+
+document.getElementById("endereco").textContent = ENDERECO;
+document.getElementById("horario").textContent = HORARIO;
+document.getElementById("bairro").textContent = BAIRRO;
+document.getElementById("maps").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(BUSCA_MAPA);
+document.getElementById("waze").href = "https://waze.com/ul?q=" + encodeURIComponent(BUSCA_MAPA) + "&navigate=yes";
+
+/* ======== Agenda ======== */
+var MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;" }[c]; }); }
+function card(e, past) {
+  var d = new Date(e.data + "T12:00:00");
+  var href = e.link || wa(WA_MSG.evento + e.nome);
+  return '<article class="ev' + (past ? ' ev--past' : '') + '">' +
+    (e.foto && !past ? '<img class="ev__img" src="' + esc(e.foto) + '" alt="' + esc(e.nome) + '" loading="lazy">' : '') +
+    '<div class="ev__date"><b>' + String(d.getDate()).padStart(2, "0") + '</b><span>' + MESES[d.getMonth()] + '</span></div>' +
+    '<div class="ev__body"><h3>' + esc(e.nome) + '</h3>' +
+    '<span class="ev__meta">' + esc([e.local, e.hora].filter(Boolean).join(" · ")) + '</span>' +
+    (e.nota ? '<span class="ev__meta">' + esc(e.nota) + '</span>' : '') +
+    (past ? '' : '<a class="ev__cta" href="' + esc(href) + '" target="_blank" rel="noopener">' + (e.link ? 'Ingressos' : 'Quero ir') + ' →</a>') +
+    '</div></article>';
+}
+(function () {
+  var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  var ev = EVENTOS.slice().sort(function (a, b) { return a.data < b.data ? -1 : 1; });
+  var next = ev.filter(function (e) { return new Date(e.data + "T23:59:59") >= hoje; });
+  var past = ev.filter(function (e) { return new Date(e.data + "T23:59:59") < hoje; }).reverse().slice(0, 4);
+  document.getElementById("evNext").innerHTML = next.length ? next.map(function (e) { return card(e, false); }).join("") :
+    '<p class="empty">Nenhum evento marcado agora. Siga <a href="https://instagram.com/yetumusic" target="_blank" rel="noopener" style="color:var(--lime)">@yetumusic</a> para saber do próximo.</p>';
+  document.getElementById("evPast").innerHTML = past.map(function (e) { return card(e, true); }).join("");
+  document.getElementById("pastTitle").hidden = !past.length;
+  var c = document.getElementById("evCount");
+  if (next.length) { c.textContent = next.length; c.hidden = false; }
+})();
+
+/* ======== Abas (#whatsapp / #eventos / #local) ======== */
+var TABS = ["whatsapp", "eventos", "local", "sobre"];
+function show() {
+  var h = location.hash.slice(1), t = TABS.indexOf(h) > -1 ? h : "whatsapp";
+  TABS.forEach(function (k) { document.getElementById("p-" + k).hidden = k !== t; });
+  document.querySelectorAll(".tabs a").forEach(function (a) {
+    if (a.getAttribute("data-tab") === t) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+}
+window.addEventListener("hashchange", function () { show(); document.querySelector(".tabs").scrollIntoView({ block: "nearest" }); });
+show();
+</script>
+
+</body>
+</html>

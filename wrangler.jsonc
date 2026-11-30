@@ -1,0 +1,13 @@
+// Um único Worker serve os dois endereços a partir deste repositório:
+//   yetumusic.com.br        -> index.html da raiz (página da Black)
+//   links.yetumusic.com.br  -> pasta links/ (página de links da bio)
+{
+  "name": "yetu",
+  "main": "worker.js",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}
